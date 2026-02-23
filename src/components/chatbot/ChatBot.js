@@ -21,63 +21,7 @@ const ChatBot = () => {
         { "role": "model", "parts": [{ "text": "I am a chatbot created by Amit Kumar." }] },
     ];
 
-    const recommendedPrompts = [
-  { id: 1, prompt: "How can I reduce stress in daily life?" },
-  { id: 2, prompt: "How do I learn a new language faster?" },
-  { id: 3, prompt: "How can I stay motivated every day?" },
-  { id: 4, prompt: "How do I start meditation as a beginner?" },
-  { id: 5, prompt: "How can I manage my time better?" },
-  { id: 6, prompt: "How can I improve my writing skills?" },
-  { id: 7, prompt: "How do I become more confident while speaking?" },
-  { id: 8, prompt: "How can I build healthy daily habits?" },
-  { id: 9, prompt: "How can I focus better at work?" },
-  { id: 10, prompt: "How can I be more productive?" },
-
-  { id: 11, prompt: "How do I start a podcast?" },
-  { id: 12, prompt: "How can I create a good morning routine?" },
-  { id: 13, prompt: "How can I improve my coding skills?" },
-  { id: 14, prompt: "How do I grow my professional network?" },
-  { id: 15, prompt: "How can I maintain work-life balance?" },
-  { id: 16, prompt: "How do I build a personal brand online?" },
-  { id: 17, prompt: "How can I think more creatively?" },
-  { id: 18, prompt: "How can I become a better listener?" },
-  { id: 19, prompt: "How do I stop procrastinating?" },
-  { id: 20, prompt: "How should I plan my finances?" },
-
-  { id: 21, prompt: "How do I start learning digital marketing?" },
-  { id: 22, prompt: "How should I prepare for an interview?" },
-  { id: 23, prompt: "How can I build self-confidence?" },
-  { id: 24, prompt: "How can I improve my sleep?" },
-  { id: 25, prompt: "How do I start a side hustle?" },
-  { id: 26, prompt: "How can I manage anxiety?" },
-  { id: 27, prompt: "How do I learn graphic design?" },
-  { id: 28, prompt: "How can I develop a growth mindset?" },
-  { id: 29, prompt: "How can I improve my communication skills?" },
-  { id: 30, prompt: "How can I stay organized at home?" },
-
-  { id: 31, prompt: "How can I improve my memory?" },
-  { id: 32, prompt: "How can I lose weight in a healthy way?" },
-  { id: 33, prompt: "How do I learn photography basics?" },
-  { id: 34, prompt: "How should I handle difficult conversations?" },
-  { id: 35, prompt: "How can I plan a balanced diet?" },
-  { id: 36, prompt: "How can a team work better together?" },
-  { id: 37, prompt: "How can I practice gratitude daily?" },
-  { id: 38, prompt: "How can I build strong relationships?" },
-  { id: 39, prompt: "How do I start learning a musical instrument?" },
-  { id: 40, prompt: "How can I stay updated with news?" },
-
-  { id: 41, prompt: "How can I improve my writing?" },
-  { id: 42, prompt: "How can I take care of my mental health?" },
-  { id: 43, prompt: "How do I start exercising regularly?" },
-  { id: 44, prompt: "How can I set and achieve goals?" },
-  { id: 45, prompt: "How can I live a more sustainable life?" },
-  { id: 46, prompt: "How can I become a better leader?" },
-  { id: 47, prompt: "How can I improve my emotional intelligence?" },
-  { id: 48, prompt: "How do I start learning web development?" },
-  { id: 49, prompt: "How can I simplify my lifestyle?" },
-  { id: 50, prompt: "How can I reduce screen time?" }
-];
-    const sendMessage = async () => {
+const sendMessage = async () => {
         if (!API_KEY) {
             console.error('API key is missing');
             return;
@@ -149,6 +93,62 @@ const ChatBot = () => {
     };
 
     useEffect(() => {
+        const recommendedPrompts = [
+            { id: 1, prompt: "How can I reduce stress in daily life?" },
+            { id: 2, prompt: "How do I learn a new language faster?" },
+            { id: 3, prompt: "How can I stay motivated every day?" },
+            { id: 4, prompt: "How do I start meditation as a beginner?" },
+            { id: 5, prompt: "How can I manage my time better?" },
+            { id: 6, prompt: "How can I improve my writing skills?" },
+            { id: 7, prompt: "How do I become more confident while speaking?" },
+            { id: 8, prompt: "How can I build healthy daily habits?" },
+            { id: 9, prompt: "How can I focus better at work?" },
+            { id: 10, prompt: "How can I be more productive?" },
+
+            { id: 11, prompt: "How do I start a podcast?" },
+            { id: 12, prompt: "How can I create a good morning routine?" },
+            { id: 13, prompt: "How can I improve my coding skills?" },
+            { id: 14, prompt: "How do I grow my professional network?" },
+            { id: 15, prompt: "How can I maintain work-life balance?" },
+            { id: 16, prompt: "How do I build a personal brand online?" },
+            { id: 17, prompt: "How can I think more creatively?" },
+            { id: 18, prompt: "How can I become a better listener?" },
+            { id: 19, prompt: "How do I stop procrastinating?" },
+            { id: 20, prompt: "How should I plan my finances?" },
+
+            { id: 21, prompt: "How do I start learning digital marketing?" },
+            { id: 22, prompt: "How should I prepare for an interview?" },
+            { id: 23, prompt: "How can I build self-confidence?" },
+            { id: 24, prompt: "How can I improve my sleep?" },
+            { id: 25, prompt: "How do I start a side hustle?" },
+            { id: 26, prompt: "How can I manage anxiety?" },
+            { id: 27, prompt: "How do I learn graphic design?" },
+            { id: 28, prompt: "How can I develop a growth mindset?" },
+            { id: 29, prompt: "How can I improve my communication skills?" },
+            { id: 30, prompt: "How can I stay organized at home?" },
+
+            { id: 31, prompt: "How can I improve my memory?" },
+            { id: 32, prompt: "How can I lose weight in a healthy way?" },
+            { id: 33, prompt: "How do I learn photography basics?" },
+            { id: 34, prompt: "How should I handle difficult conversations?" },
+            { id: 35, prompt: "How can I plan a balanced diet?" },
+            { id: 36, prompt: "How can a team work better together?" },
+            { id: 37, prompt: "How can I practice gratitude daily?" },
+            { id: 38, prompt: "How can I build strong relationships?" },
+            { id: 39, prompt: "How do I start learning a musical instrument?" },
+            { id: 40, prompt: "How can I stay updated with news?" },
+
+            { id: 41, prompt: "How can I improve my writing?" },
+            { id: 42, prompt: "How can I take care of my mental health?" },
+            { id: 43, prompt: "How do I start exercising regularly?" },
+            { id: 44, prompt: "How can I set and achieve goals?" },
+            { id: 45, prompt: "How can I live a more sustainable life?" },
+            { id: 46, prompt: "How can I become a better leader?" },
+            { id: 47, prompt: "How can I improve my emotional intelligence?" },
+            { id: 48, prompt: "How do I start learning web development?" },
+            { id: 49, prompt: "How can I simplify my lifestyle?" },
+            { id: 50, prompt: "How can I reduce screen time?" }
+        ];
         const shuffledPrompts = recommendedPrompts.sort(() => 0.5 - Math.random());
         setRandomItems(shuffledPrompts.slice(0, 3));
     }, []);
