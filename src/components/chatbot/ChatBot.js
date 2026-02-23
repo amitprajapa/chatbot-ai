@@ -12,7 +12,6 @@ const ChatBot = () => {
     const [typingMessage, setTypingMessage] = useState('');
     const [isTyping, setIsTyping] = useState(false);
     const textareaRef = useRef(null);
-    const chatBodyRef = useRef(null);
     const [randomItems, setRandomItems] = useState([]);
 
     const trainingPrompt = [
